@@ -19,7 +19,10 @@ Solana Subscriptions and Allowances turns recurring billing and delegated spendi
 
 The most important design move is that the user still has one token delegate at the SPL Token account level, but that delegate is a program-derived Subscription Authority. Real spending permission is then controlled by separate delegation accounts, which enables several simultaneous business relationships without each one overwriting the last token delegate.
 
-## Status
+## Public Article
 
-Prepared privately on 2026-06-10. Not yet published or submitted.
+Read the full article:
 
+https://github.com/TamerMansour-AI/solana-subscriptions-allowances-deep-dive/blob/main/article.md
+
+Published as a public GitHub proof artifact on 2026-06-10.
