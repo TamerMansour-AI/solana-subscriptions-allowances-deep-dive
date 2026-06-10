@@ -21,7 +21,7 @@ This piece is written for builders evaluating whether to use Solana Subscription
 Public link:
 
 ```text
-TBD after publishing
+https://github.com/TamerMansour-AI/solana-subscriptions-allowances-deep-dive/blob/main/article.md
 ```
 
 Eligibility caution:
@@ -29,4 +29,3 @@ Eligibility caution:
 ```text
 The Superteam Canada listing appears to be Canada-only on the public page. Do not submit this artifact to that listing unless Tamer confirms eligibility or the sponsor explicitly allows agent/non-Canada submissions.
 ```
-
